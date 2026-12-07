@@ -1,205 +1,59 @@
-# Hi, I'm Aayush Kumar 👋
+<div align="center">
 
-**Java Developer | Backend Engineer | Full-Stack Developer**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:2563eb&height=180&section=header&text=Aayush%20Kumar&fontSize=42&fontColor=ffffff&fontAlignY=38" alt="Aayush Kumar — Software Engineer" width="100%" />
 
-Welcome to my GitHub! I'm passionate about building practical, scalable applications with a focus on backend systems, REST APIs, and full-stack development. I specialize in Java-based solutions that combine performance, architecture, and user-centric design.
+### B.Tech Information Technology · 2027 batch
 
----
+**Aspiring Java Developer | Software Engineer | Backend Developer**
 
-## 🛠️ Tech Stack
+[GitHub](https://github.com/AayushKumar-IT) · [LinkedIn](https://linkedin.com/in/aayushkumarit/)
 
-**Backend & Core:**
-- Java (SE & EE)
-- Spring Boot
-- REST APIs
-- Microservices Architecture
-- Database Design & Optimization
-
-**Frontend:**
-- React
-- TypeScript
-- HTML5 / CSS3
-- JavaScript
-
-**Databases:**
-- MySQL
-- Data modeling & SQL optimization
-
-**Tools & Technologies:**
-- Git & GitHub
-- JWT Authentication
-- Java WebSocket
-- NLP Integration
-- Maven
-- Vercel Deployment
+</div>
 
 ---
 
-## 💼 What I Do
+## About
 
-I build end-to-end web applications and backend systems that are:
-- ✅ Well-architected and scalable
-- ✅ User-focused and intuitive
-- ✅ Production-ready with proper error handling
-- ✅ Secure with authentication & authorization
-- ✅ Documented and maintainable
+I’m an Information Technology student focused on building practical software with **Java** and modern web technologies. I’m interested in backend and full-stack development, REST APIs, and problem-solving, and I enjoy working across application logic, data, and user-facing features.
 
-My work spans:
-- **Full-Stack Development:** Complete applications from database to UI
-- **Backend Engineering:** REST APIs, authentication, business logic
-- **Database Design:** Relational schema design and optimization
-- **System Architecture:** Multi-tier application design
+## Technical skills
 
----
+| Category | Technologies |
+| --- | --- |
+| **Programming** | Java, Python, JavaScript, TypeScript |
+| **Backend** | Spring Boot, Express.js, REST APIs |
+| **Frontend** | React, Angular, HTML, CSS, Tailwind CSS |
+| **Database** | MySQL, PostgreSQL, SQLite, SQL |
+| **Tools** | Git, GitHub, Maven |
 
-## 🌟 Featured Projects
+## Featured projects
 
-### 1. **Student Grievance Management System** ⭐
-A full-stack application for managing student grievances and complaints in educational institutions.
+| Project | Overview | Stack |
+| --- | --- | --- |
+| [**AI-Based Student Grievance Management System**](https://github.com/AayushKumar-IT/Student-Grievance-Management-System) | Role-based grievance workflows for students, faculty, and administrators, with status tracking and an AI service for grievance analysis. | Java 17, Spring Boot, Angular, Python, MySQL |
+| [**Paperly — Question Paper Generator**](https://github.com/AayushKumar-IT/EdiGlobe-Major) | Organizes a question bank and generates randomized papers from subject, topic, difficulty, and marks criteria, with PDF and DOCX exports. | Java 17, Spring Boot, Angular, MySQL |
+| [**Grade Tracker**](https://github.com/AayushKumar-IT/CodeAlpha_StudentGradeTraker) | A Java web application to manage students and grades, calculate averages, and serve a browser UI and JSON API backed by SQLite. | Java, SQLite, HTML, CSS, JavaScript |
+| [**HunarHub**](https://github.com/AayushKumar-IT/Unified_Mentor_Hunarhub) | A marketplace where customers can discover local entrepreneurs, products, and services, with separate customer, entrepreneur, and admin workflows. | React, Express, PostgreSQL, REST |
+| [**AnnData — Farmer-to-Consumer Marketplace**](https://github.com/AayushKumar-IT/Unified_Mentor_AnnData) | Connects shoppers with local farmers and supports product discovery, inventory management, and order workflows. | React, Express, PostgreSQL, Tailwind CSS |
 
-**Features:**
-- Student grievance submission & tracking
-- Grievance status management
-- Real-time updates
-- Secure user authentication
-- Responsive web interface
-- Production deployment
+## GitHub activity
 
-**Tech:** React | Node.js/Backend | Database | REST APIs
+<div align="center">
 
-🔗 **Live Demo:** [https://student-grievance-management-system-ten.vercel.app](https://student-grievance-management-system-ten.vercel.app)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=AayushKumar-IT&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub profile statistics for Aayush Kumar" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AayushKumar-IT&layout=compact&theme=github_dark&hide_border=true" alt="Most-used languages on Aayush Kumar's public repositories" />
 
-📍 [View Project](https://github.com/AayushKumar-IT/Student-Grievance-Management-System)
+<img src="https://streak-stats.demolab.com?user=AayushKumar-IT&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 
----
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AayushKumar-IT&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
 
-### 2. **CodeAlpha_AI-Chatbot**
-An intelligent chatbot system with NLP capabilities and real-time communication.
+</div>
 
-**Features:**
-- Context-aware conversation handling
-- Multi-intent detection
-- Java WebSocket for real-time messaging
-- MySQL database for conversation history
-- NLP-powered responses
+## Contact
 
-**Tech:** Java | WebSocket | NLP | MySQL | REST APIs
-
-📍 [View Project](https://github.com/AayushKumar-IT/CodeAlpha_AI-Chatbot)
+- **GitHub:** [github.com/AayushKumar-IT](https://github.com/AayushKumar-IT)
+- **LinkedIn:** [linkedin.com/in/aayushkumarit](https://linkedin.com/in/aayushkumarit/)
 
 ---
 
-### 3. **Student Grade Tracker**
-A grade management and tracking system for educational institutions.
-
-**Features:**
-- Student grade recording & management
-- Performance analytics
-- Grade report generation
-- Data persistence & retrieval
-- User-friendly interface
-
-**Tech:** Java | MySQL | Spring Boot
-
-📍 [View Project](https://github.com/AayushKumar-IT/CodeAlpha_StudentGradeTraker)
-
----
-
-### 4. **Online Reservation System**
-A booking and reservation platform for managing reservations efficiently.
-
-**Tech:** Java | MySQL | REST APIs
-
-📍 [View Project](https://github.com/AayushKumar-IT/-OIBSIP-Java-Task1-Online-Reservation-System-)
-
----
-
-## 🎯 My Focus Areas
-
-- **Backend Development** — Building robust, scalable server-side applications
-- **REST API Design** — Creating clean, well-documented APIs
-- **Full-Stack Solutions** — End-to-end application development
-- **Database Architecture** — Designing efficient, normalized databases
-- **Authentication & Security** — Implementing secure authentication mechanisms
-- **Real-Time Systems** — WebSocket-based real-time applications
-- **Production Deployment** — Deploying applications to live environments
-
----
-
-## 📊 Development Approach
-
-I follow best practices in:
-- ✅ Clean Code Principles
-- ✅ Object-Oriented Design (OOP)
-- ✅ RESTful API Architecture
-- ✅ Secure Authentication (JWT)
-- ✅ Error Handling & Logging
-- ✅ Documentation & Code Comments
-- ✅ Version Control (Git)
-- ✅ Production-Ready Code
-
----
-
-## 🚀 Current Focus
-
-- Deepening expertise in **Spring Boot microservices**
-- Exploring **advanced database optimization**
-- Building **production-ready full-stack applications**
-- Contributing to **real-world problem solving**
-- Expanding knowledge in **cloud deployment** (AWS/Azure/Vercel)
-
----
-
-## 💡 I'm Open To
-
-- 🔗 **Internships** — Junior Developer / Backend Engineer roles
-- 💼 **Freelance Projects** — Full-stack & backend development
-- 🤝 **Collaborations** — Open-source contributions & team projects
-- 📚 **Learning** — Mentoring & knowledge sharing
-
----
-
-## 📈 Repository Highlights
-
-Browse my work:
-- Backend APIs & Services
-- Full-stack web applications
-- Database design implementations
-- Production-deployed projects
-- Educational & real-world applications
-
-🔗 [All Repositories](https://github.com/AayushKumar-IT?tab=repositories)
-
----
-
-## 📬 Connect With Me
-
-- **Email:** aayushkumar2715@gmail.com
-- **LinkedIn:** [Aayush Kumar](https://www.linkedin.com/in/aayushkumarit/)
-- **GitHub:** [@AayushKumar-IT](https://github.com/AayushKumar-IT)
-
----
-
-## 📝 Quick Stats
-
-- 🎓 Java Developer with focus on backend systems
-- 💻 Full-stack development experience
-- 📚 Continuous learner & problem solver
-- 🔧 8+ projects completed
-- 🚀 Production deployments
-
----
-
-## ✨ Let's Build Something Great!
-
-I'm always interested in discussing:
-- Java & Spring Boot architectures
-- Full-stack development challenges
-- Internship & career opportunities
-- Collaborative projects
-
-Feel free to reach out! 🚀
-
----
-
-**Last Updated:** October 2026
+<sub>Statistics and activity charts are generated by third-party GitHub widget services and reflect publicly available profile data.</sub>
